@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../loom-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "b93d4fb",
+  "objective": "Close the fleet bar gaps of 2026-12-16: root CONTEXT.md with the product class declaration (CTX-1, STD-1), README em dashes removed (STD-2), the 2026-11-23 handoff filled (CTX-3), and a page lint with its tests wired as a pre-land gate (TST-1 partial)",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md",
+    "tools",
+    ".agents/repository-policy.json",
+    ".agents/handoffs/2026-11-23-claude-site-wording-2026-11-23.md"
+  ],
+  "started": "2026-12-16T12:36:54-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:42:43-05:00"
+}
